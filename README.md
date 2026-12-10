@@ -59,13 +59,4 @@
 
 <br>
 
-<img src="assets/h-activity.svg" alt="06 — Activity" width="100%">
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=omakolkar4&show_icons=true&hide_border=true&bg_color=0b1120&title_color=4d8dff&icon_color=a78bfa&text_color=8a93ad" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omakolkar4&layout=compact&hide_border=true&bg_color=0b1120&title_color=4d8dff&text_color=8a93ad&langs_count=6" alt="Top languages">
-</p>
-
-<br>
-
 <a href="mailto:omakolkar4@gmail.com"><img src="assets/cta.svg" alt="Let's build something intelligent — omakolkar4@gmail.com" width="100%"></a>
